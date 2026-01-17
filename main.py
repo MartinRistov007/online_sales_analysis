@@ -2,7 +2,7 @@ from product import Product
 from product_manager import ProductManager
 
 manager = ProductManager()
-p1 = Product("Laptop", 1000, 5)
+p1 = Product("Laptop", 1200, 5)
 p2 = Product("Mouse", 20, 50)
 
 manager.add_product(p1)
